@@ -72,10 +72,6 @@ All videos were produced directly by this project.
 - **100% Offline Testable**: LLMs, Wolfram|Alpha, and external network dependencies all have hermetic test stubs. The entire test suite requires zero API keys and consumes zero quota.
 - **License-Conscious Problem Bank**: External question banks are fetched client-side in the user's browser rather than saved on the server, ensuring strict compliance with third-party terms of service.
 
-## Quality
-
-Backend test suite execution on 2026-10-14: **3135 passed, 12 skipped, 1 failed** (parallel suite; the one failure is a test against a live third-party site and passes when run on its own; the 130 serial real-render tests last ran 2026-10-12).
-
 ## License
 
 Screenshots, videos, and documentation in this repository are copyright protected. Redistribution without permission is strictly prohibited. See [LICENSE](LICENSE).
